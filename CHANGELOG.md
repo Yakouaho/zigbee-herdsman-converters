@@ -1,5 +1,13 @@
 # Changelog
 
+## [26.142.1](https://github.com/Koenkk/zigbee-herdsman-converters/compare/v26.142.0...v26.142.1) (2026-12-13)
+
+
+### Bug Fixes
+
+* **ignore:** bump @biomejs/biome from 2.6.9 to 2.6.10 in the minor-patch group ([#14145](https://github.com/Koenkk/zigbee-herdsman-converters/issues/14145)) ([737fb36](https://github.com/Koenkk/zigbee-herdsman-converters/commit/737fb3634e7f1ad87c5a6ed6b4e2e9c7a2c52d20))
+* MiBoxer E3-ZR: apply requested brightness when turning on ([#14141](https://github.com/Koenkk/zigbee-herdsman-converters/issues/14141)) ([c3b988d](https://github.com/Koenkk/zigbee-herdsman-converters/commit/c3b988d5d9be71632d77591aec5def554ed02bbb))
+
 ## [26.142.0](https://github.com/Koenkk/zigbee-herdsman-converters/compare/v26.141.0...v26.142.0) (2026-12-12)
 
 
